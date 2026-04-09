@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-04-05T10:00:00Z",
+  "data": {
+    "pageViews": 2300,
+    "users": 1250,
+    "sessions": 980,
+    "avgSessionDuration": 145.5,
+    "bounceRate": 42.3,
+    "goalCompletions": 95,
+    "goalValue": 14250,
+    "topPages": [
+      {
+        "pagePath": "/products",
+        "pageViews": 450,
+        "users": 350,
+        "bounceRate": 25.5
+      },
+      {
+        "pagePath": "/pricing",
+        "pageViews": 320,
+        "users": 280,
+        "bounceRate": 35.0
+      },
+      {
+        "pagePath": "/about",
+        "pageViews": 290,
+        "users": 220,
+        "bounceRate": 48.5
+      }
+    ],
+    "traffic_source": [
+      {
+        "source": "organic search",
+        "users": 650,
+        "sessions": 720
+      },
+      {
+        "source": "direct",
+        "users": 350,
+        "sessions": 150
+      },
+      {
+        "source": "referral",
+        "users": 250,
+        "sessions": 110
+      }
+    ]
+  }
+}

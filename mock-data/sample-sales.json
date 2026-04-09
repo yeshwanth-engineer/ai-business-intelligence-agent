@@ -1,0 +1,12 @@
+{
+  "range": "Sales!A1:B6",
+  "majorDimension": "ROWS",
+  "values": [
+    ["Metric", "Value"],
+    ["Total Sales", 12000],
+    ["Total Orders", 45],
+    ["Avg Order Value", 266.67],
+    ["Top Product", "NCC Uniform Shirt"],
+    ["Return Rate", 3.2]
+  ]
+}

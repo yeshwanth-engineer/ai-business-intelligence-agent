@@ -1,0 +1,54 @@
+{
+  "decisionId": "dec_abc123",
+  "timestamp": "2026-04-05T10:45:00Z",
+  "analysis": {
+    "issues": [
+      {
+        "description": "Conversion rate is low at 1.96% - significant room for improvement",
+        "impact": "high"
+      },
+      {
+        "description": "Average order value ($266.67) could be increased through upselling",
+        "impact": "medium"
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "High website traffic (2,300 pageviews) can be leveraged with conversion optimization",
+        "potential_roi": 25000
+      },
+      {
+        "description": "Strong product-market fit for NCC Uniform Shirt suggests upsell opportunities",
+        "potential_roi": 15000
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "action": "run_discount_campaign",
+      "description": "Run targeted 15% discount campaign for first-time visitors to boost conversion",
+      "targetAudience": "first-time_visitors",
+      "priority": "high",
+      "confidence": 0.85,
+      "estimatedImpact": "Increase conversion rate by 0.5% = 10+ additional sales = $2,670 revenue"
+    },
+    {
+      "action": "promote_product",
+      "description": "Feature NCC Uniform Shirt prominently - it's the top performer",
+      "targetAudience": "all_customers",
+      "priority": "high",
+      "confidence": 0.92,
+      "estimatedImpact": "Increase product sales by 20-30% due to proven popularity"
+    },
+    {
+      "action": "email_nurture",
+      "description": "Send educational emails about value proposition to reduce bounce rate on pricing page",
+      "targetAudience": "bounced_users",
+      "priority": "medium",
+      "confidence": 0.72,
+      "estimatedImpact": "Recover 5-10% of bounced visitors = $1,000+ revenue"
+    }
+  ],
+  "summary": "Strong traffic performance with conversion optimization opportunities. NCC Uniform Shirt is clearly resonating - amplify. Consider pricing page messaging to improve conversion from 1.96% to 2.5%+.",
+  "status": "pending_execution"
+}
