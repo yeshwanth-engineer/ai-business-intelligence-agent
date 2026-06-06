@@ -122,12 +122,6 @@ See [SETUP_GUIDE.md](./docs/SETUP_GUIDE.md) for detailed instructions.
 
 ```
 ai-business-intelligence-agent/
-├── workflows/
-│   ├── 1-data-collection.json
-│   ├── 2-ai-decision-engine.json
-│   ├── 3-action-execution.json
-│   ├── 4-reporting.json
-│   └── 5-error-handling.json
 ├── mock-data/
 │   ├── sample-analytics.json
 │   ├── sample-sales.json
